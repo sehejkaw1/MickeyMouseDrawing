@@ -1,6 +1,6 @@
-*********Mickey Mouse Drawing**********
+*********Mickey Mouse Drawing*********
 
-This is a drawing of Mickey Mouse's face drawn programmatically by writing C# code.
+This is a drawing of Mickey Mouse's face drawn programmatically by writing C# code. A simple animation is also done using the facial features programatically.
 
 *****Screenshot*****
 
